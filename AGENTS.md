@@ -1,5 +1,14 @@
 # AGENTS.md
 
+## When to extend the framework
+
+Use this guidance when proposing scope. A specific task takes precedence.
+
+- Start with a concrete consumer failure, duplicated rule, measured bottleneck or compatibility need. Describe the smallest example and the observable outcome. Keep speculative extension points in the consumer until their shared contract is understood.
+- Keep deterministic, engine-independent behavior here. For example, a puzzle's move budget, legal result and progress invariants belong in portable code. A particular encounter's dialogue, level order, assets and hint timing belong to its game. Unity input, scene and rendering adapters stay outside this library.
+- Compare a local fix with a public API change. Include migration, saved data, package updates and maintenance in that comparison. Prefer a small regression example that fails before the fix. Preserve required validation and support for existing consumers.
+- Prioritize correctness, reliability and actual reuse over adding modules for hypothetical future games. When proposing a release, identify the consumer benefit and how to verify it. A documentation note alone calls for no package version change.
+
 ## Package Version Source
 
 Context: Unity package staging and CI release builds.
