@@ -2,6 +2,8 @@
 
 ## When to extend the framework
 
+Before expanding the framework, check the [design principles](docs/design-principles.md). Identify the recurring or planned use, inspect existing modules for overlap and choose the owner (portable library, engine adapter or game). Show the smallest useful API and how to validate it. Avoid unrelated refactors and mandatory dependencies for optional behavior.
+
 This is a reusable C# foundation for future games, including Unity projects. A recurring development need or a clear use in a planned game is enough reason to propose an addition. There is no requirement for an active consumer, a second implementation or commercial demand.
 
 - Sketch the smallest useful call site and its expected outcome. For example, a turn-based game may need to restore a move budget after undo. Test that invariant with portable data, leaving encounter dialogue, assets and hint timing to the game.
@@ -30,7 +32,7 @@ Reason: Consumers should be able to understand what their code does by reading i
 
 ## Breaking changes
 
-Breaking changes are always welcome when they result in a better codebase. Prefer a clearer, simpler, more robust or more efficient design over preserving backward compatibility. Document affected contracts and migration steps, and mark breaking changes using Conventional Commits and Semantic Versioning.
+Check the module's documented maturity and compare the design benefit with migration costs for callers and saved data. A stable contract requires a clear benefit that outweighs those costs. At every level, document affected behavior and migration steps, test the change and follow [contribution guidelines](CONTRIBUTING.md) for breaking commits and versioning.
 
 ## Engine-independent concurrency
 

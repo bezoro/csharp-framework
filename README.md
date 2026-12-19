@@ -1,5 +1,9 @@
 # Bezoro Framework
 
+Bezoro maintains these libraries to reuse tested game logic across current and future projects. Choose the modules that fit the game. Domain-specific libraries such as chess belong here when they can stand on their own. Scene objects, input bindings and rendering live in engine adapters such as the [Unity framework](https://github.com/bezoro/unity--bezoro-framework).
+
+See [design principles](docs/design-principles.md) for scope, module maturity and compatibility decisions.
+
 Reusable C# libraries for Unity 6 and other .NET game projects, including Godot .NET. The repository uses the .NET 10 SDK and `LangVersion=latest`. Runtime libraries target `net10.0` and `netstandard2.1`; Unity consumes the precompiled .NET Standard assemblies through the `upm` branch.
 
 The framework separates immutable shared data, synchronized services and exclusively owned execution storage. Engine adapters marshal only operations that require the scene thread. See [concurrency, ownership and migration](docs/concurrency.md) for the module contracts and worker-to-engine boundaries.
