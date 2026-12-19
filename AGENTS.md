@@ -2,12 +2,11 @@
 
 ## When to extend the framework
 
-Use this guidance when proposing scope. A specific task takes precedence.
+This is a reusable C# foundation for future games, including Unity projects. A recurring development need or a clear use in a planned game is enough reason to propose an addition. There is no requirement for an active consumer, a second implementation or commercial demand.
 
-- Start with a concrete consumer failure, duplicated rule, measured bottleneck or compatibility need. Describe the smallest example and the observable outcome. Keep speculative extension points in the consumer until their shared contract is understood.
-- Keep deterministic, engine-independent behavior here. For example, a puzzle's move budget, legal result and progress invariants belong in portable code. A particular encounter's dialogue, level order, assets and hint timing belong to its game. Unity input, scene and rendering adapters stay outside this library.
-- Compare a local fix with a public API change. Include migration, saved data, package updates and maintenance in that comparison. Prefer a small regression example that fails before the fix. Preserve required validation and support for existing consumers.
-- Prioritize correctness, reliability and actual reuse over adding modules for hypothetical future games. When proposing a release, identify the consumer benefit and how to verify it. A documentation note alone calls for no package version change.
+- Sketch the smallest useful call site and its expected outcome. For example, a turn-based game may need to restore a move budget after undo. Test that invariant with portable data, leaving encounter dialogue, assets and hint timing to the game.
+- Prefer a small, understandable contract that people and coding agents can reuse. Defer configuration options whose behavior cannot yet be illustrated. Keep Unity input, scenes and rendering adapters outside this library.
+- Weigh saved implementation effort against maintenance, migrations and compatibility with existing callers and saves. For new capabilities, use a focused example or test. For fixes, prefer a regression case that fails before the fix. Preserve required verification and release rules.
 
 ## Package Version Source
 
