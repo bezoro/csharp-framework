@@ -94,12 +94,12 @@ Consume through `IWordSource`, mutate the concrete provider, and load files thro
 
 ## Build and validation
 
-Use the SDK selected by [global.json](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/global.json):
+Use the SDK selected by [global.json](https://github.com/bezoro/csharp-framework/blob/1738fd2dc35251ced5e3db054d2afa81a200c12d/global.json):
 
 ```bash
 dotnet build src/Bezoro.TypingSystem/Bezoro.TypingSystem.csproj -c Release
 dotnet test tests/Bezoro.TypingSystem.Tests/Bezoro.TypingSystem.Tests.csproj -c Release -f net10.0
 ```
 
-See [the TypingSystem tests](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/tests/Bezoro.TypingSystem.Tests/README.md) for completion, single-pass source, removal, and concurrent-consumer coverage.
+See [the TypingSystem tests](https://github.com/bezoro/csharp-framework/blob/1738fd2dc35251ced5e3db054d2afa81a200c12d/tests/Bezoro.TypingSystem.Tests/README.md) for completion, single-pass source, removal, and concurrent-consumer coverage.
 

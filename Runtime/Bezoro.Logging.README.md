@@ -313,12 +313,12 @@ Metadata providers also execute on the logging caller's thread. Use cached frame
 
 ## Build and validation
 
-Use the SDK selected by [global.json](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/global.json):
+Use the SDK selected by [global.json](https://github.com/bezoro/csharp-framework/blob/1738fd2dc35251ced5e3db054d2afa81a200c12d/global.json):
 
 ```bash
 dotnet build src/Bezoro.Logging/Bezoro.Logging.csproj -c Release
 dotnet test tests/Bezoro.Logging.Tests/Bezoro.Logging.Tests.csproj -c Release -f net10.0
 ```
 
-The test project defines `DEBUG` so conditional log calls are exercised in Release tests. See [the Logging tests](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/tests/Bezoro.Logging.Tests/README.md).
+The test project defines `DEBUG` so conditional log calls are exercised in Release tests. See [the Logging tests](https://github.com/bezoro/csharp-framework/blob/1738fd2dc35251ced5e3db054d2afa81a200c12d/tests/Bezoro.Logging.Tests/README.md).
 

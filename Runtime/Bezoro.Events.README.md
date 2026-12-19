@@ -139,12 +139,12 @@ The same pattern applies to Godot: enqueue from producers and flush in `_Process
 
 ## Build and validation
 
-Use the SDK selected by [global.json](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/global.json):
+Use the SDK selected by [global.json](https://github.com/bezoro/csharp-framework/blob/1738fd2dc35251ced5e3db054d2afa81a200c12d/global.json):
 
 ```bash
 dotnet build src/Bezoro.Events/Bezoro.Events.csproj -c Release
 dotnet test tests/Bezoro.Events.Tests/Bezoro.Events.Tests.csproj -c Release -f net10.0
 ```
 
-See [the Events tests](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/tests/Bezoro.Events.Tests/README.md) for lifecycle and concurrency coverage.
+See [the Events tests](https://github.com/bezoro/csharp-framework/blob/1738fd2dc35251ced5e3db054d2afa81a200c12d/tests/Bezoro.Events.Tests/README.md) for lifecycle and concurrency coverage.
 
