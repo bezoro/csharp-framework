@@ -15,6 +15,10 @@ pwsh -NoProfile -File scripts/Export-PublicApi.ps1 -Check
 
 For a public API change, build Release and regenerate the compiled API snapshots with `scripts/Export-PublicApi.ps1`. Review the generated signature changes for each target framework and document intentional breaking changes. Behavioral changes still need focused tests and review.
 
+## Module maturity and compatibility
+
+Use the [design principles](docs/design-principles.md) to assess each affected module independently. State any known maturity level, the benefit of the change and the cost to callers. Check behavior and persisted data as well as signatures. For an incompatible change, include a before-and-after usage example or data migration steps and a test covering the affected contract. The release rules below apply at every maturity level.
+
 ## Code changes
 
 Keep engine dependencies outside deterministic rules and general-purpose modules. Local chess must work without a UCI client. Explicit analysis may await a client; applying a manual move must not wait for engine search. Keep snapshots immutable and document who owns mutable state and disposable resources.
