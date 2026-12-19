@@ -85,7 +85,7 @@ Successful Start, Tick, Dispatch, and Stop paths use their existing storage. Con
 
 ## Validation
 
-The [test suite](https://github.com/bezoro/csharp-framework/blob/4d23b39fd431d6e72e2aa0b69a33e8e5096a7b0f/tests/Bezoro.Behaviors.Tests/README.md) covers all composition directions, budget-one continuations, parallel fairness, tokens and one-shot completions, fault cleanup, constructor ownership, reentrancy, and warmed allocation checks. The [benchmarks](https://github.com/bezoro/csharp-framework/blob/4d23b39fd431d6e72e2aa0b69a33e8e5096a7b0f/benchmarks/Bezoro.Behaviors.Benchmarks/README.md) use preallocated graphs and contexts. Managed tests do not establish Unity player, IL2CPP, or Godot export behavior.
+The [test suite](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/tests/Bezoro.Behaviors.Tests/README.md) covers all composition directions, budget-one continuations, parallel fairness, tokens and one-shot completions, fault cleanup, constructor ownership, reentrancy, and warmed allocation checks. The [benchmarks](https://github.com/bezoro/csharp-framework/blob/e2c22f5b8f1d139b5699346fed59126b82bb04c3/benchmarks/Bezoro.Behaviors.Benchmarks/README.md) use preallocated graphs and contexts. Managed tests do not establish Unity player, IL2CPP, or Godot export behavior.
 
 ## Callback ownership migration
 
